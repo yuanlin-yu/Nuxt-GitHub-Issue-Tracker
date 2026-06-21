@@ -15,7 +15,7 @@ A serverless, lightweight analytics and user tracking solution for Nuxt applicat
 ### 1. Set Up GitHub
 
 1. **Create a Repository:** Create a public or private GitHub repository (e.g., `track-data`) to store your tracking logs.
-2. **Create a Target Issue:** Open a new issue in that repository (e.g., `#1: Production Analytics Log`). Note down the **Issue Number**.
+2. **Create a Target Issue:** Open a new issue in that repository (e.g., `#1: comments`). Note down the **Issue Number**.
 3. **Generate a Personal Access Token (PAT):**
    - Go to GitHub **Settings** -> **Developer Settings** -> **Personal Access Tokens (Fine-grained)**.
    - Generate a token with **Read and Write** access to **Issues**.
